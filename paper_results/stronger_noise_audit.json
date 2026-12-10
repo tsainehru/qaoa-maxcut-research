@@ -1,0 +1,31 @@
+{
+  "status": "verified",
+  "independent_saved_distribution_checks": 180,
+  "max_reconstruction_error": 5.3290705182007514e-14,
+  "powell_depth_changes_100_to_1000": 5,
+  "powell_depth_changes_1000_to_5000": 0,
+  "max_selected_reference_gain": 0.0,
+  "cobyla_depth_changes_100_to_1000": 0,
+  "powell_changed_graphs": [
+    "F_n6_d0.3_g0",
+    "F_n6_d0.3_g1",
+    "F_n6_d0.5_g1",
+    "F_n7_d0.3_g0",
+    "F_n7_d0.3_g1"
+  ],
+  "cobyla_changed_graphs": [],
+  "mean_powell_layer_gain_100": -0.0025470029395953386,
+  "mean_powell_layer_gain_1000": 0.002221905662965077,
+  "mean_cobyla_layer_gain_100": 0.0018042709879119896,
+  "mean_cobyla_layer_gain_1000": 0.002221905857692339,
+  "per_depth_powell_100": {
+    "1": 0.7852177536693424,
+    "2": 0.8204897622390895,
+    "3": 0.8179427592994942
+  },
+  "per_depth_powell_1000": {
+    "1": 0.7852177536693512,
+    "2": 0.8206633918464411,
+    "3": 0.8228852975094064
+  }
+}

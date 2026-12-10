@@ -1,0 +1,140 @@
+{
+  "independent_followup_distributions_checked": 474,
+  "followup_max_expected_cut_reconstruction_error": 6.217248937900877e-14,
+  "unlabelled_structures": 9,
+  "structure_groups": [
+    [
+      "F_n6_d0.3_g0",
+      "F_n6_d0.3_g1"
+    ],
+    [
+      "F_n6_d0.5_g0"
+    ],
+    [
+      "F_n6_d0.5_g1"
+    ],
+    [
+      "F_n6_d0.75_g0"
+    ],
+    [
+      "F_n6_d0.75_g1"
+    ],
+    [
+      "F_n7_d0.3_g0",
+      "F_n7_d0.3_g1"
+    ],
+    [
+      "F_n7_d0.5_g0"
+    ],
+    [
+      "F_n7_d0.5_g1"
+    ],
+    [
+      "F_n7_d0.75_g0",
+      "F_n7_d0.75_g1"
+    ]
+  ],
+  "equal_structure_weighted_interaction_sensitivity": {
+    "mean": -0.002681164318131399,
+    "ci_low": -0.003327783391166724,
+    "ci_high": -0.0019989523997789613
+  },
+  "primary_choices_at_100": {
+    "F_n6_d0.3_g0": 3,
+    "F_n6_d0.3_g1": 3,
+    "F_n6_d0.5_g0": 3,
+    "F_n6_d0.5_g1": 3,
+    "F_n6_d0.75_g0": 3,
+    "F_n6_d0.75_g1": 3,
+    "F_n7_d0.3_g0": 3,
+    "F_n7_d0.3_g1": 3,
+    "F_n7_d0.5_g0": 3,
+    "F_n7_d0.5_g1": 3,
+    "F_n7_d0.75_g0": 3,
+    "F_n7_d0.75_g1": 3
+  },
+  "extended_selected_gain_by_depth": {
+    "0.0_1": {
+      "mean": 0.0,
+      "max": 0.0
+    },
+    "0.0_2": {
+      "mean": 0.0,
+      "max": 0.0
+    },
+    "0.0_3": {
+      "mean": 0.0,
+      "max": 0.0
+    },
+    "0.01_1": {
+      "mean": 0.0,
+      "max": 0.0
+    },
+    "0.01_2": {
+      "mean": 0.0,
+      "max": 0.0
+    },
+    "0.01_3": {
+      "mean": 0.0,
+      "max": 0.0
+    }
+  },
+  "extended_depth_changes_from_1000": {
+    "0.0": 0,
+    "0.01": 0
+  },
+  "stronger_noise_choice_changes_100_to_1000": 5,
+  "stronger_noise_depths_100": {
+    "F_n6_d0.3_g0": 2,
+    "F_n6_d0.3_g1": 2,
+    "F_n6_d0.5_g0": 2,
+    "F_n6_d0.5_g1": 2,
+    "F_n6_d0.75_g0": 2,
+    "F_n6_d0.75_g1": 2,
+    "F_n7_d0.3_g0": 2,
+    "F_n7_d0.3_g1": 2,
+    "F_n7_d0.5_g0": 2,
+    "F_n7_d0.5_g1": 2,
+    "F_n7_d0.75_g0": 2,
+    "F_n7_d0.75_g1": 2
+  },
+  "stronger_noise_depths_1000": {
+    "F_n6_d0.3_g0": 3,
+    "F_n6_d0.3_g1": 3,
+    "F_n6_d0.5_g0": 2,
+    "F_n6_d0.5_g1": 3,
+    "F_n6_d0.75_g0": 2,
+    "F_n6_d0.75_g1": 2,
+    "F_n7_d0.3_g0": 3,
+    "F_n7_d0.3_g1": 3,
+    "F_n7_d0.5_g0": 2,
+    "F_n7_d0.5_g1": 2,
+    "F_n7_d0.75_g0": 2,
+    "F_n7_d0.75_g1": 2
+  },
+  "cobyla_choice_changes": {
+    "0.0": 0,
+    "0.01": 0
+  },
+  "ramp_powell_choice_changes": {},
+  "fixed_controls": {
+    "1": {
+      "mean_fixed_angle_loss": 0.008625348554172517,
+      "mean_retuning_change": 9.392537585624224e-06
+    },
+    "2": {
+      "mean_fixed_angle_loss": 0.02384229584178883,
+      "mean_retuning_change": 0.00012693372882293318
+    },
+    "3": {
+      "mean_fixed_angle_loss": 0.04072807258101231,
+      "mean_retuning_change": 0.0004981881202536279
+    }
+  },
+  "tie_threshold_sensitivity": {
+    "0": 0,
+    "0.001": 0,
+    "0.005": 0,
+    "0.01": 3
+  }
+}
