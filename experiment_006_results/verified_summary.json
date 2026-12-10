@@ -1,0 +1,62 @@
+{
+  "graph_count": 12,
+  "optimizer_trajectories": 144,
+  "checkpoint_rows": 432,
+  "independent_probability_checks": 432,
+  "max_expected_cut_reconstruction_error": 5.1514348342607263e-14,
+  "bootstrap_note": "Percentile 95% bootstrap over 12 sampled graphs pooled; exploratory, not stratified population inference.",
+  "noise_depth_choices_changed": 0,
+  "ideal_depth_choices_changed": 0,
+  "noise_budget_change_in_layer_gain": {
+    "mean": 0.008198236818107487,
+    "ci_low": 0.004221823333651446,
+    "ci_high": 0.012495387328110116
+  },
+  "ideal_budget_change_in_layer_gain": {
+    "mean": 0.011008907603724444,
+    "ci_low": 0.00661257978144741,
+    "ci_high": 0.015794816723525843
+  },
+  "noise_by_budget_interaction": {
+    "mean": -0.002810670785616957,
+    "ci_low": -0.003385794029679895,
+    "ci_high": -0.0022094918873359014
+  },
+  "unique_training_evaluations": 62759,
+  "trajectories_converged": 130,
+  "per_start_noise_choice_changes": {
+    "random": 9,
+    "linear_ramp": 0
+  },
+  "native_gate_count_per_layer": {
+    "F_n6_d0.3_g0": 11,
+    "F_n6_d0.3_g1": 11,
+    "F_n6_d0.5_g0": 14,
+    "F_n6_d0.5_g1": 14,
+    "F_n6_d0.75_g0": 17,
+    "F_n6_d0.75_g1": 17,
+    "F_n7_d0.3_g0": 13,
+    "F_n7_d0.3_g1": 13,
+    "F_n7_d0.5_g0": 17,
+    "F_n7_d0.5_g1": 17,
+    "F_n7_d0.75_g0": 23,
+    "F_n7_d0.75_g1": 23
+  },
+  "status": "verified",
+  "sa": {
+    "20": {
+      "runs": 360,
+      "mean_terminal_ratio": 0.9972222222222222,
+      "mean_best_ratio": 0.9996527777777777,
+      "terminal_optimal_runs": 352,
+      "best_optimal_runs": 359
+    },
+    "100": {
+      "runs": 360,
+      "mean_terminal_ratio": 0.9996527777777777,
+      "mean_best_ratio": 1.0,
+      "terminal_optimal_runs": 359,
+      "best_optimal_runs": 360
+    }
+  }
+}

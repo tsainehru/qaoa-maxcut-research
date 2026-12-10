@@ -1,0 +1,582 @@
+[
+  {
+    "graph_id": "F_n6_d0.3_g0",
+    "vertices": 6,
+    "target_density": 0.3,
+    "actual_density": 0.3333333333333333,
+    "graph_seed": 1104392247885757251,
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "exact_maxcut": 5,
+    "optimal_bitstrings": 2
+  },
+  {
+    "graph_id": "F_n6_d0.3_g1",
+    "vertices": 6,
+    "target_density": 0.3,
+    "actual_density": 0.3333333333333333,
+    "graph_seed": 11637928982258937910,
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "exact_maxcut": 5,
+    "optimal_bitstrings": 2
+  },
+  {
+    "graph_id": "F_n6_d0.5_g0",
+    "vertices": 6,
+    "target_density": 0.5,
+    "actual_density": 0.5333333333333333,
+    "graph_seed": 13034810498996462959,
+    "edges": [
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "exact_maxcut": 6,
+    "optimal_bitstrings": 14
+  },
+  {
+    "graph_id": "F_n6_d0.5_g1",
+    "vertices": 6,
+    "target_density": 0.5,
+    "actual_density": 0.5333333333333333,
+    "graph_seed": 11614045940672827376,
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "exact_maxcut": 7,
+    "optimal_bitstrings": 2
+  },
+  {
+    "graph_id": "F_n6_d0.75_g0",
+    "vertices": 6,
+    "target_density": 0.75,
+    "actual_density": 0.7333333333333333,
+    "graph_seed": 3792968317873500861,
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "exact_maxcut": 8,
+    "optimal_bitstrings": 4
+  },
+  {
+    "graph_id": "F_n6_d0.75_g1",
+    "vertices": 6,
+    "target_density": 0.75,
+    "actual_density": 0.7333333333333333,
+    "graph_seed": 16221745430827748561,
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "exact_maxcut": 8,
+    "optimal_bitstrings": 2
+  },
+  {
+    "graph_id": "F_n7_d0.3_g0",
+    "vertices": 7,
+    "target_density": 0.3,
+    "actual_density": 0.2857142857142857,
+    "graph_seed": 3132386129224978016,
+    "edges": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "exact_maxcut": 6,
+    "optimal_bitstrings": 2
+  },
+  {
+    "graph_id": "F_n7_d0.3_g1",
+    "vertices": 7,
+    "target_density": 0.3,
+    "actual_density": 0.2857142857142857,
+    "graph_seed": 16823745823142785987,
+    "edges": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "exact_maxcut": 6,
+    "optimal_bitstrings": 2
+  },
+  {
+    "graph_id": "F_n7_d0.5_g0",
+    "vertices": 7,
+    "target_density": 0.5,
+    "actual_density": 0.47619047619047616,
+    "graph_seed": 6222586583895043369,
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        4,
+        6
+      ]
+    ],
+    "exact_maxcut": 8,
+    "optimal_bitstrings": 4
+  },
+  {
+    "graph_id": "F_n7_d0.5_g1",
+    "vertices": 7,
+    "target_density": 0.5,
+    "actual_density": 0.47619047619047616,
+    "graph_seed": 9477229299599082562,
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ]
+    ],
+    "exact_maxcut": 8,
+    "optimal_bitstrings": 4
+  },
+  {
+    "graph_id": "F_n7_d0.75_g0",
+    "vertices": 7,
+    "target_density": 0.75,
+    "actual_density": 0.7619047619047619,
+    "graph_seed": 4110134479655022571,
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "exact_maxcut": 11,
+    "optimal_bitstrings": 8
+  },
+  {
+    "graph_id": "F_n7_d0.75_g1",
+    "vertices": 7,
+    "target_density": 0.75,
+    "actual_density": 0.7619047619047619,
+    "graph_seed": 7050461468672847581,
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        5,
+        6
+      ]
+    ],
+    "exact_maxcut": 11,
+    "optimal_bitstrings": 8
+  }
+]

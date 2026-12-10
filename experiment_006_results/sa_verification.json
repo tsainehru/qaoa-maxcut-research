@@ -1,0 +1,5 @@
+{
+  "status": "verified",
+  "replayed_sa_runs": 720,
+  "method": "full candidate cut recomputation, independent of incremental update"
+}

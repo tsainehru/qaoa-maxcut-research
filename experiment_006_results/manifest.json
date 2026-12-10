@@ -1,0 +1,53 @@
+{
+  "protocol": {
+    "master_seed": 20261113,
+    "sizes": [
+      6,
+      7
+    ],
+    "target_densities": [
+      0.3,
+      0.5,
+      0.75
+    ],
+    "graphs_per_cell": 2,
+    "depths": [
+      1,
+      2,
+      3
+    ],
+    "noise_rates": [
+      0.0,
+      0.01
+    ],
+    "checkpoints": [
+      100,
+      300,
+      1000
+    ],
+    "starts": [
+      "random",
+      "linear_ramp"
+    ],
+    "tie_tolerance_expected_ratio": 0.005,
+    "noise_model": "independent local depolarising replacement after each native cost gate on both endpoints and after each mixer",
+    "mixer_rate_factor": 0.1,
+    "all_gates_remain_at_zero_angle": true,
+    "initial_state": "ideal plus state",
+    "training_shots": 0,
+    "final_shots": 0,
+    "outcome": "exact expected cut divided by exact MaxCut",
+    "optimizer": "Powell",
+    "xtol": 1e-06,
+    "ftol": 1e-08,
+    "checkpoint_method": "anytime best of one trajectory; early convergence retained",
+    "graph_generator": "uniform fixed edge count conditioned on connectedness",
+    "source_sha256": "70d4943784a0293a477819b5369347fde299f2cb5d09b61dad326a9c195c1fa7",
+    "python": "3.12.6",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1"
+  },
+  "status": "complete",
+  "started_utc": "2026-11-13T18:13:53.882318+00:00",
+  "completed_utc": "2026-11-13T18:19:16.183308+00:00"
+}
